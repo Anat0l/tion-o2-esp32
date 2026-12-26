@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+.idea/
+private_config.ini
+*.log

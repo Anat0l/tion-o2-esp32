@@ -1,0 +1,17 @@
+; Пример локальной конфигурации PlatformIO (скопируйте в private_config.ini и заполните свои значения)
+
+[env]
+ota_password = YOUR_OTA_PASSWORD
+build_src_flags =
+	'-D WIFI_INITIAL_AP_PASSWORD="YOUR_AP_PASSWORD"'
+	'-D OTA_PASSWORD="${env.ota_password}"'
+	'-D TION_INPUT_PIN=19'
+	'-D TION_OUTPUT_PIN=16'
+
+[env:usb]
+upload_port = COM3
+monitor_port = COM3
+
+[env:ota]
+upload_port = 192.168.1.200
+monitor_port = COM3
